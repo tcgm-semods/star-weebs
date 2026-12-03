@@ -143,7 +143,7 @@ def _on_startup(host, pygame, screen):
                 "picture cache was seeded", cls.__name__)
 
 
-def _on_shutdown(**_kwargs):
+def _on_shutdown(*_args, **_kwargs):
     if _patched_class is not None:
         for name, (original, was_own) in _originals.items():
             try:
